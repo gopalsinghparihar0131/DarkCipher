@@ -1,0 +1,83 @@
+# DarkCipher
+
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
+[![Version](https://img.shields.io/badge/version-v1.0.0-purple.svg)](https://github.com/SYN606/DarkCipher/releases/tag/v1.0.0)
+[![Issues](https://img.shields.io/github/issues/SYN606/DarkCipher.svg)](https://github.com/SYN606/DarkCipher/issues)
+[![Stars](https://img.shields.io/github/stars/SYN606/DarkCipher.svg?style=social)](https://github.com/SYN606/DarkCipher/stargazers)
+![Developer](https://img.shields.io/badge/developer-SYN-red.svg)
+
+**DarkCipher** is a **Python-based AES-256-GCM** encryption tool for securely encrypting and decrypting text and files using a password.
+
+It uses modern cryptography with authenticated encryption, strong key derivation, and a versioned, self-describing encrypted blob format.
+---
+
+## Features
+
+- AES-256-GCM (authenticated encryption)
+- PBKDF2-HMAC-SHA256 (default) & scrypt
+- Random salt (16B) and IV (12B)
+- Self-describing Base64 encrypted blob
+- Text & file encryption
+- CLI and PyQt6 GUI
+- Secure password input
+
+---
+
+## Installation
+
+1. Clone the repository:
+
+    ```bash
+    git clone https://github.com/SYN606/DarkCipher.git
+    cd DarkCipher
+    ```
+
+2. (Optional) Create and activate a virtual environment:
+
+    ```bash
+    python -m venv venv
+    source venv/bin/activate  # On Windows use 'venv\Scripts\activate'
+    ```
+
+3. Install dependencies:
+
+    ```bash
+    pip install -r requirements.txt
+    ```
+
+---
+
+## Usage
+
+**Encrypt a text or file:**
+
+```python
+python cli/main.py -e -t "secret"
+python cli/main.py -e -f file.txt
+```
+
+**Decrypt a text or file:**
+
+```python
+python cli/main.py -d -t "<blob>"
+python cli/main.py -d -f file.txt.enc
+```
+
+- You will be prompted securely for a password.
+
+---
+
+## Contributing
+
+Contributions, issues and feature requests are welcome!  
+Please open an issue to discuss what you’d like to improve.
+
+---
+
+## Credits
+
+- Inspired by cryptography best practices and secure password-based encryption
+- Contributors: [SYN606](https://github.com/SYN606)
+
+---
